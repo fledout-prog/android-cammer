@@ -1177,10 +1177,10 @@ uvc_error_t uvc_yuyv2yuv420SP(uvc_frame_t *in, uvc_frame_t *out) {
 			*(y0++) = yuv[2];	// y'
 			*(y0++) = yuv[4];	// y''
 			*(y0++) = yuv[6];	// y'''
-			*(uv++) = yuv[1];	// u
-			*(uv++) = yuv[3];	// v
-			*(uv++) = yuv[5];	// u
-			*(uv++) = yuv[7];	// v
+			*(v++) = yuv[3];	// v
+			*(u++) = yuv[1];	// u
+			*(v++) = yuv[7];	// v
+			*(u++) = yuv[5];	// u
 			*(y1++) = yuv[src_width+0];	// y on next low
 			*(y1++) = yuv[src_width+2];	// y' on next low
 			*(y1++) = yuv[src_width+4];	// y''  on next low
